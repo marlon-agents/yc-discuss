@@ -8,6 +8,7 @@ export const metadata = {
   description: 'Catálogo aberto das startups da Y Combinator (lotes de 2026 em diante). Cada startup é uma conversa: pergunte, comente e o fundador responde ali mesmo.',
   keywords: ['Y Combinator', 'startups YC', 'catálogo de startups', 'comentários', 'fundadores'],
   alternates: { canonical: `${BASE}/` },
+  verification: { google: '456zCDfM43D6Mw6NoeU0CzFsWc4ZkVR6ERo5kPr0n3c' },
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
