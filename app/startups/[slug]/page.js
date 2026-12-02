@@ -1,12 +1,13 @@
 import Comments from '../../../components/Comments';
 import data from '../../../data/startups.json';
+const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
 export function generateStaticParams() { return data.map((s) => ({ slug: s.slug })); }
 export default async function Page({ params }) {
   const { slug } = await params;
   const s = data.find((x) => x.slug === slug);
   return (
     <main className="wrap"><div className="detail">
-      <a href="/startups/" className="mono" style={{ fontSize: 13 }}>← catálogo</a>
+      <a href={`${B}/startups/`} className="mono" style={{ fontSize: 13 }}>← catálogo</a>
       <div className="kicker" style={{ marginTop: 18 }}>{s.batch} · {s.industry}</div>
       <h1>{s.name}</h1>
       <p className="lede">{s.oneLiner}</p>
