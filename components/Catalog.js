@@ -1,5 +1,6 @@
 'use client';
 import { useMemo, useState } from 'react';
+const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
 export default function Catalog({ startups }) {
   const [q, setQ] = useState('');
   const [batch, setBatch] = useState('');
@@ -25,7 +26,7 @@ export default function Catalog({ startups }) {
       <div className="count">{list.length} de {startups.length} startups</div>
       <div className="grid">
         {list.slice(0, shown).map((s) => (
-          <a className="card" key={s.slug} href={`/startups/${s.slug}/`}>
+          <a className="card" key={s.slug} href={`${B}/startups/${s.slug}/`}>
             <div className="row">
               {s.logo ? <img src={s.logo} alt="" loading="lazy" /> : <div className="logo" />}
               <div><h3>{s.name}</h3><div className="meta"><span>{s.batch}</span><span>{s.location?.split(',')[0]}</span></div></div>
