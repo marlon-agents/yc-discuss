@@ -1,11 +1,12 @@
 import './globals.css';
+const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
 export const metadata = { title: 'YC Discuss', description: 'Cada startup da YC é uma conversa. Comente e fale com o fundador.' };
 export default function RootLayout({ children }) {
   return (
     <html lang="pt-BR"><body>
       <header className="top">
-        <a href="/" className="brand"><span className="mark">¶</span> yc/discuss</a>
-        <nav><a href="/startups/">Catálogo</a><a href="https://github.com/yc-oss/api">Fonte dos dados</a></nav>
+        <a href={`${B}/`} className="brand"><span className="mark">¶</span> yc/discuss</a>
+        <nav><a href={`${B}/startups/`}>Catálogo</a><a href="https://github.com/yc-oss/api">Fonte dos dados</a></nav>
       </header>
       {children}
       <footer className="foot">
