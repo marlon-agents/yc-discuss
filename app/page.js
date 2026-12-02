@@ -1,4 +1,5 @@
 import data from '../data/startups.json';
+const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
 export default function Home() {
   const hiring = data.filter((s) => s.hiring).length;
   const batches = new Set(data.map((s) => s.batch)).size;
@@ -8,7 +9,7 @@ export default function Home() {
         <div className="kicker">Startups da Y Combinator, 2026 em diante</div>
         <h1>Não é vitrine.<br/>É <em>conversa</em> com quem construiu.</h1>
         <p className="lede">Cada startup tem uma página aberta. Você pergunta, discorda, elogia. O fundador responde ali, na frente de todo mundo.</p>
-        <a className="cta" href="/startups/">Ver as {data.length} startups →</a>
+        <a className="cta" href={`${B}/startups/`}>Ver as {data.length} startups →</a>
       </section>
 
       <div className="thread" aria-label="Exemplo de conversa">
