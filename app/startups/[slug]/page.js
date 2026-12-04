@@ -1,7 +1,7 @@
 import Comments from '../../../components/Comments';
 import data from '../../../data/startups.json';
 const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const SITE = 'https://marlonferreira1800-hue.github.io';
+const SITE = 'https://marlon-agents.github.io';
 export function generateStaticParams() { return data.map((s) => ({ slug: s.slug })); }
 export async function generateMetadata({ params }) {
   const { slug } = await params;
