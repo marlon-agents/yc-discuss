@@ -13,7 +13,7 @@ export default function Comments({ slug }) {
     s.async = true;
     s.crossOrigin = 'anonymous';
     const attrs = {
-      'data-repo': 'marlonferreira1800-hue/yc-discuss',
+      'data-repo': 'marlon-agents/yc-discuss',
       'data-repo-id': 'R_kgDOWDfNAw',
       'data-category': 'Comentarios',
       'data-category-id': 'DIC_kwDOWDfNA84DMcPi',
