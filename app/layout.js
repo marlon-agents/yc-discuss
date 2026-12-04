@@ -1,6 +1,6 @@
 import './globals.css';
 const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const SITE = 'https://marlonferreira1800-hue.github.io';
+const SITE = 'https://marlon-agents.github.io';
 const BASE = `${SITE}${B}`;
 export const metadata = {
   metadataBase: new URL(SITE),
