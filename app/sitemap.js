@@ -1,6 +1,6 @@
 import data from '../data/startups.json';
 const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const SITE = 'https://marlonferreira1800-hue.github.io';
+const SITE = 'https://marlon-agents.github.io';
 export const dynamic = 'force-static';
 export default function sitemap() {
   const BASE = `${SITE}${B}`;
