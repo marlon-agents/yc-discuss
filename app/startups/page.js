@@ -1,7 +1,7 @@
 import data from '../../data/startups.json';
 import Catalog from '../../components/Catalog';
 const B = process.env.NEXT_PUBLIC_BASE_PATH || '';
-const SITE = 'https://marlonferreira1800-hue.github.io';
+const SITE = 'https://marlon-agents.github.io';
 export const metadata = {
   title: 'Catálogo de startups da YC (2026 em diante)',
   description: 'Busque e filtre as startups da Y Combinator por lote, setor e quem está contratando. Cada startup tem uma página de conversa aberta com o fundador.',
